@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/email-client/static/css/main.85964f17.css",
+    "main.js": "/email-client/static/js/main.6d2de421.js",
+    "static/js/453.72426497.chunk.js": "/email-client/static/js/453.72426497.chunk.js",
+    "index.html": "/email-client/index.html",
+    "main.85964f17.css.map": "/email-client/static/css/main.85964f17.css.map",
+    "main.6d2de421.js.map": "/email-client/static/js/main.6d2de421.js.map",
+    "453.72426497.chunk.js.map": "/email-client/static/js/453.72426497.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.85964f17.css",
+    "static/js/main.6d2de421.js"
+  ]
+}
